@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+output_questions/
+test_output/
+test_output_v2/
+test_output_v3/
+sample_questions.mp4
